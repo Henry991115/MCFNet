@@ -1,7 +1,4 @@
 # -*- coding: utf-8 -*-
-# @Author  : Haonan Wang
-# @File    : CTrans.py
-# @Software: PyCharm
 # coding=utf-8
 from __future__ import absolute_import
 from __future__ import division
@@ -304,4 +301,5 @@ class ChannelTransformer(nn.Module):
         x4 = x4 + en4  if en4 is not None else None
 
         return x1, x2, x3, x4
+
 
