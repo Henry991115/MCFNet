@@ -1,1 +1,1 @@
-Multi-scale Cascaded Large-Model for Whole-body ROI Segmentation
+Multi-scale Cascaded Foundation Model for Whole-body Organs-at-risk Segmentation
